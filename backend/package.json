@@ -1,0 +1,43 @@
+{
+  "name": "smart-bill-manager-backend",
+  "version": "1.0.0",
+  "description": "AI-powered invoice extraction backend for RKM LOOM SPARES",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "migrate": "node src/migrations/run.js",
+    "seed": "node src/seeds/inventorySeed.js",
+    "test": "jest --coverage"
+  },
+  "keywords": ["invoice", "ocr", "ai", "textile"],
+  "author": "RKM LOOM SPARES",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "pg": "^8.11.3",
+    "redis": "^4.6.11",
+    "bull": "^4.11.5",
+    "multer": "^1.4.5-lts.1",
+    "aws-sdk": "^2.1524.0",
+    "axios": "^1.6.2",
+    "@google-cloud/vision": "^3.3.7",
+    "fuzzyset": "^1.0.6",
+    "joi": "^17.11.0",
+    "uuid": "^9.0.1",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "express-validator": "^7.0.0",
+    "jsonwebtoken": "^9.1.2",
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.4",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3",
+    "dotenv-cli": "^7.3.0"
+  }
+}
